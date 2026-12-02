@@ -2,6 +2,7 @@
 <Plugin>
   <Name>Intel GPU Firmware (Alpha)</Name>
   <PluginURL>https://raw.githubusercontent.com/centauri/unraid-intel-gpu-firmware/alpha/intel.gpu.firmware.plg</PluginURL>
+  <PluginAuthor>Intel GPU Firmware contributors</PluginAuthor>
   <Icon>https://raw.githubusercontent.com/centauri/unraid-intel-gpu-firmware/2026.11.24i-alpha2/web/intel-gpu-firmware.png</Icon>
   <Support>https://github.com/centauri/unraid-intel-gpu-firmware/issues</Support>
   <Project>https://github.com/centauri/unraid-intel-gpu-firmware</Project>
